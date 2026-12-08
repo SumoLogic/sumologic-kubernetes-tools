@@ -35,7 +35,7 @@ WORKDIR /logs-generator
 COPY ./src/rust/logs-generator .
 RUN cargo build --release
 
-FROM alpine:3.24
+FROM alpine:3.25
 ARG TARGETARCH
 ARG TARGETOS
 ENV HELM_VERSION="4.3.1"
