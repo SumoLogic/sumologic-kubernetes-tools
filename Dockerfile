@@ -39,7 +39,7 @@ FROM alpine:3.25
 ARG TARGETARCH
 ARG TARGETOS
 ENV HELM_VERSION="4.3.2"
-ENV YQ_VERSION="4.54.3"
+ENV YQ_VERSION="4.55.1"
 ENV KUBECTL_VERSION="v1.37.3"
 ENV UPGRADE_2_0_SCRIPT_URL="https://raw.githubusercontent.com/SumoLogic/sumologic-kubernetes-collection/release-v2.0/deploy/helm/sumologic/upgrade-2.0.0.sh"
 RUN set -ex \
